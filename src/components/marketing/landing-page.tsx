@@ -113,8 +113,8 @@ export default function LandingPage() {
         <h2>Find your way in</h2>
         <div className="aq-grid three">
           {[
-            ["Lake cage farms", "Track rectangular and circular cages from nursery to harvest.", "#feeding", "For cage farms", "/aquasmart-farm.webp", "Floating cages viewed from above"],
-            ["Pond and tank farms", "Manage depth, volume and feed requirements for each system.", "#feeding", "For pond and tank farms", "/aquasmart-pond-nets.webp", "A net being gathered in a lined pond"],
+            ["Lake cage farms", "Track rectangular and circular cages from nursery to harvest.", "#how", "See how it works", "/aquasmart-farm.webp", "Floating cages viewed from above"],
+            ["Pond and tank farms", "Manage depth, volume and feed requirements for each system.", "#features", "Explore features", "/aquasmart-pond-nets.webp", "A net being gathered in a lined pond"],
             ["Investors and partners", "See how production records are reviewed and traced through month-end reporting.", "#data", "For investors and partners", "/aquasmart-production.webp", "Production reporting in Aquasmart"],
           ].map(([title, description, href, label, image, alt]) => <article className="aq-card aq-path" key={title}>
             <Image src={image} width={640} height={360} sizes="(max-width:700px) 90vw, 30vw" alt={alt}/>
@@ -124,18 +124,8 @@ export default function LandingPage() {
       </section>
       <section id="how" className="aq-wrap aq-section"><h2>From the farm to the decision in four steps</h2><div className="aq-grid">{steps.map(([title,desc],i) => <article key={title}><small>Step {i+1}</small><h3>{title}</h3><p>{desc}</p></article>)}</div></section>
       <section id="features" className="aq-tint"><div className="aq-wrap aq-section"><h2>Everything a fish farm runs on, in one place</h2><div className="aq-grid">{modules.map(([Icon,title,desc]) => <article className="aq-card" key={title}><Icon size={28} weight="fill" aria-hidden="true"/><h3>{title}</h3><p>{desc}</p></article>)}</div></div></section>
-      <section id="feeding" className="aq-wrap aq-section aq-split">
-        <div className="aq-feed-scroll" tabIndex={0} role="region" aria-label="Monthly feed plan"><Image src="/aquasmart-feed-plan.webp" width={1280} height={720} alt="Monthly feed plan broken down by production system" /></div><div><h2>Plan feed for each cage, pond or tank</h2><p>Match pellet size to fish weight and compare monthly requirements with stock and confirmed deliveries.</p><ul><li>Daily and weekly feed amounts</li><li>Projected purchasing shortfalls</li><li>Plan versus actual, system by system</li></ul></div></section>
       <section id="ai" className="aq-operator"><div className="aq-wrap aq-section aq-split"><div><h2>Ask your farm a question. Get an answer from your own records.</h2><p>Use the AI Operator to explore questions about feed requirements and production plans using farm-scoped records. Forecasts are identified as projections.</p></div><Image src="/aquasmart-operator.webp" width={1280} height={702} alt="SUSTAIN AI Operator workspace"/></div></section>
       <section id="data" className="aq-tint"><div className="aq-wrap aq-section"><h2>Your data, your farm</h2><div className="aq-grid">{trust.map(([title,desc]) => <article key={title}><h3>{title}</h3><p>{desc}</p></article>)}</div></div></section>
-      <section id="field" className="aq-wrap aq-section aq-split">
-        <div className="aq-field-intro"><h2>In the field at Tanganyika Blue</h2><p>In Kigoma, Tanzania, Tanganyika Blue uses Aquasmart to record feeding and track its native tilapia on Lake Tanganyika.</p></div>
-        <div className="aq-field-photos">
-          <Image className="aq-weighing" src="/aquasmart-weighing.webp" alt="Farm crew weighing fish in a suspended net basket beside a cage" width={1204} height={1600} sizes="(max-width: 700px) 100vw, 46vw" />
-          
-        </div>
-        <div><strong className="aq-stat">97.8%</strong><p>of batch-days had feeding recorded in the first 90 days for 2026 batches, up from 56.7% for 2024 batches kept in farm books.</p></div>
-      </section>
       <section id="about" className="aq-wrap aq-section aq-split">
         <Image src="/aquasmart-floating-cage.webp" width={1204} height={1600} alt="Farm team tending a floating cage" /><div><h2>Built by people who farm</h2><p>SUSTAIN Switzerland develops Aquasmart with farm teams. The production-management application connects observations made at the water’s edge with the records managers use to plan and report.</p></div>
       </section>
@@ -147,6 +137,6 @@ export default function LandingPage() {
       <h3 className="aq-faq-heading">Frequently asked questions</h3>{faqs.map(([q,a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div>
       <form id="contact" onSubmit={prepareRequest}><h3>Request a demo</h3><p>Contact us directly at <a className="aq-email" href={"mailto:"+contact}>{contact}</a>.</p>{fields.map((label,i) => <label key={label}>{label}<input required={i<3} name={label} type={i===1 ? "email" : "text"} maxLength={300} autoComplete={i===0 ? "name" : i===1 ? "email" : undefined}/></label>)}<button className="aq-button">Prepare email request</button><small>Review and send your request in your email app.</small>{draft && <p role="status">If your email app didn’t open, contact {contact}.</p>}</form></div></section>
     </main>
-    <footer><div className="aq-wrap aq-section aq-foot"><div><strong>SUSTAIN Aquasmart</strong><p>Record-based management for farms with cages, ponds and tanks.<br/>Part of the SUSTAIN Platform.</p></div><div><a href="#features">Features</a><a href="#ai">AI Operator</a><a href="#demo">Request a demo</a></div><div><a href="#about">About us</a><a href="#field">In the field</a><a href={"mailto:"+contact}>Contact the team</a><small>© 2026 SUSTAIN Switzerland GmbH</small></div></div></footer>
+    <footer><div className="aq-wrap aq-section aq-foot"><div><strong>SUSTAIN Aquasmart</strong><p>Record-based management for farms with cages, ponds and tanks.<br/>Part of the SUSTAIN Platform.</p></div><div><a href="#features">Features</a><a href="#ai">AI Operator</a><a href="#demo">Request a demo</a></div><div><a href="#about">About us</a><a href={"mailto:"+contact}>Contact the team</a><small>© 2026 SUSTAIN Switzerland GmbH</small></div></div></footer>
   </div>
 }
