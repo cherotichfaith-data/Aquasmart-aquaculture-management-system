@@ -36,7 +36,7 @@ export default function LandingPage() {
     <main>
       <section id="product" className="aq-hero-band"><div className="aq-wrap aq-hero">
         <div><h1>Know how your fish are growing and when to plan for harvest.</h1>
-        <p>Aquasmart is fish farm management software for cages, ponds and tanks. Track each batch, see how much feed you have, and use the latest sample weights to estimate when fish will reach harvest size.</p>
+        <p><a className="aq-brand-link" href="#product">SUSTAIN Aquasmart</a> is fish farm management software for cages, ponds and tanks. Track each batch, see how much feed you have, and use the latest sample weights to estimate when fish will reach harvest size.</p>
         <div className="aq-actions"><a className="aq-button" href={demoEmail}>Request a demo</a><a className="aq-button secondary" href="#how">See how it works</a></div>
         </div>
         <div className="aq-device-scene">
