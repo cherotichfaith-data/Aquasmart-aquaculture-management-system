@@ -27,7 +27,6 @@
 .aq-grid { margin-top:30px; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px }
 .aq-grid article { border-top:2px solid var(--border); padding-top:16px }
 .aq-grid .aq-card { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:24px }
-.aq-card svg { color:var(--primary); margin-bottom:18px }
 .aq-grid small { display:block; margin-bottom:12px }
 .aq-split { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:center; gap:6% }
 .aqua-home details { border-bottom:1px solid var(--border); padding:12px 0 }
@@ -72,8 +71,7 @@
 #about img { aspect-ratio:16/9; object-fit:cover; object-position:center 23% }
 @media(max-width:700px) {
  #features .aq-grid { grid-template-columns:1fr; gap:0 }
- #features .aq-card { display:grid; grid-template-columns:28px 1fr; column-gap:12px; border:0; border-bottom:1px solid var(--border); border-radius:0; background:transparent }
- #features .aq-card svg { grid-row:span 2; margin:0 }
+ #features .aq-card { border:0; border-bottom:1px solid var(--border); border-radius:0; background:transparent }
  #features .aq-card p { margin-top:4px }
 }
 .aq-device-scene { position:relative; overflow:hidden; border-radius:8px }
@@ -106,18 +104,23 @@
 
 /* Carry the lake blues from the hero into the field workflow and closing invitation. */
 .aqua-home { background:#fbfcfd; color:#17374a }
-.aq-hero-band { background:radial-gradient(ellipse at 88% 80%,#175679 0%,transparent 55%),linear-gradient(110deg,#092b43,#104366); color:white }
+.aq-hero-band { background:#faf9f6; color:#142f40 }
 .aq-hero { padding-block:clamp(48px,6.6vw,100px) }
 .aq-hero h1 { max-width:19ch }
-.aq-hero h1 em { color:#9ad9ee; font-style:normal }
-.aq-hero p { color:#dfedf3; max-width:49ch }
+.aq-hero p { color:#304754; max-width:49ch }
 .aq-hero .aq-actions { margin-bottom:0 }
-.aq-hero a.aq-button { background:#fff; color:#103f61; border-color:white }
-.aq-hero a.aq-button:hover { color:white }
-.aq-hero a.secondary { background:transparent; color:white; border-color:#85a6ba }
-.aq-device-scene { box-shadow:0 18px 48px #031d3652; outline:1px solid #ffffff38; border-radius:14px }
+.aq-hero a.secondary:hover { color:var(--primary); background:var(--accent) }
+.aq-device-scene { box-shadow:0 10px 32px #18364c17; border-radius:14px }
+.aq-mobile-dashboard { display:none }
+@media(min-width:701px) {
+ .aq-workflow { min-height:clamp(390px,38vw,530px); align-content:center }
+ .aq-workflow img { object-position:center 54% }
+}
+@media(max-width:700px) {
+ .aq-device-scene { display:none }
+ .aq-mobile-dashboard { display:block; width:min(100%,360px); margin-inline:auto; background:#f2f5f8; padding:10px; border:1px solid var(--border); border-radius:14px }
+}
 #features .aq-card { background:transparent; border:0; border-top:2px solid #96bacb; border-radius:0; padding:20px 12px 0 0 }
-#features .aq-card svg { background:#e4f1f7; box-sizing:content-box; padding:10px; border-radius:12px }
 #how { background:linear-gradient(180deg,#edf5f8,#f6f9fa) }
 .aq-workflow li { border:0; border-left:2px solid #abc8d6; padding:0 0 28px 28px }
 .aq-workflow li:last-child { padding-bottom:0; border-color:transparent }
@@ -147,8 +150,7 @@
  }
 }
 @media(max-width:700px) {
- #features .aq-card { grid-template-columns:44px 1fr; padding:18px 0 }
- #features .aq-card svg { padding:7px }
+ #features .aq-card { padding:18px 0 }
  .aq-workflow figure { padding-right:0 }
  .aq-hero .aq-actions { display:flex }
 }

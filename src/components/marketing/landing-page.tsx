@@ -4,16 +4,13 @@ import Image from "next/image"
 import Link from "next/link"
 import { useState } from "react"
 import { Menu, X } from "lucide-react"
-import { FishSimpleIcon } from "@phosphor-icons/react/dist/icons/FishSimple"
-import { GrainsIcon } from "@phosphor-icons/react/dist/icons/Grains"
-import { CalendarDotsIcon } from "@phosphor-icons/react/dist/icons/CalendarDots"
 import "./homepage.css"
 
 const nav = [["Farm decisions", "features"], ["How it works", "how"], ["FAQ", "faq"]]
 const decisions = [
-  [FishSimpleIcon, "How many fish are in each cage, pond or tank?", "Follow each batch through stocking, transfers, losses and harvests. See the recorded fish count and estimated biomass for each system."],
-  [GrainsIcon, "Will the feed on hand last?", "Compare feed needs by pellet size with what’s in store and what’s due for delivery. See where you may need to order more."],
-  [CalendarDotsIcon, "Which batches could reach harvest size next?", "Compare sampled weights with projected growth and explore harvest dates for your target weight."],
+  ["How many fish are in each cage, pond or tank?", "Follow each batch through stocking, transfers, losses and harvests. See the recorded fish count and estimated biomass for each system."],
+  ["Will the feed on hand last?", "Compare feed needs by pellet size with what’s in store and what’s due for delivery. See where you may need to order more."],
+  ["Which batches could reach harvest size next?", "Compare sampled weights with projected growth and explore harvest dates for your target weight."],
 ] as const
 const faqs = [
   ["Do we need sensors?", "No. Your team can enter feeding, weights and other farm observations by hand."],
@@ -38,7 +35,7 @@ export default function LandingPage() {
     </div></header>
     <main>
       <section id="product" className="aq-hero-band"><div className="aq-wrap aq-hero">
-        <div><h1>Know how your fish are growing and <em>when to plan for harvest.</em></h1>
+        <div><h1>Know how your fish are growing and when to plan for harvest.</h1>
         <p>Aquasmart is fish farm management software for cages, ponds and tanks. Track each batch, see how much feed you have, and use the latest sample weights to estimate when fish will reach harvest size.</p>
         <div className="aq-actions"><a className="aq-button" href={demoEmail}>Request a demo</a><a className="aq-button secondary" href="#how">See how it works</a></div>
         </div>
@@ -71,12 +68,18 @@ export default function LandingPage() {
             </g>
           </svg>
         </div>
+        <svg className="aq-mobile-dashboard" viewBox="0 0 288 246" role="img" aria-label="Dashboard snapshot showing 524,975 fish and 29,933.6 kilograms of biomass">
+          <defs><image id="aq-dashboard-original" href="/aquasmart-dashboard-screen.png" width="1435" height="895" /></defs>
+          <svg width="288" height="43" viewBox="128 14 288 43"><use href="#aq-dashboard-original" /></svg>
+          <svg y="43" width="288" height="101" viewBox="127 221 288 101"><use href="#aq-dashboard-original" /></svg>
+          <svg y="144" width="288" height="101" viewBox="418 221 288 101"><use href="#aq-dashboard-original" /></svg>
+        </svg>
       </div></section>
       <section id="features" className="aq-wrap aq-section">
         <h2>What do you need to know this week?</h2>
         <div className="aq-grid aq-decisions">
-          {decisions.map(([Icon, title, desc]) => <article className="aq-card" key={title}>
-            <Icon size={28} weight="fill" aria-hidden="true"/><h3>{title}</h3><p>{desc}</p>
+          {decisions.map(([title, desc]) => <article className="aq-card" key={title}>
+            <h3>{title}</h3><p>{desc}</p>
           </article>)}
         </div>
       </section>
