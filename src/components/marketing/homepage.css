@@ -32,12 +32,6 @@
 .aq-grid small { display:block; margin-bottom:12px }
 .aq-stat { font-size:clamp(40px,4vw,60px); font-weight:600; letter-spacing:-.05em; line-height:1; color:var(--primary) }
 .aq-split { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:center; gap:6% }
-.aq-field-photos { grid-column:1 / -1; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px }
-#field { row-gap:28px }
-.aq-field-intro { grid-column:1 / -1 }
-.aq-field-photos img { aspect-ratio:16/9; object-fit:cover; object-position:50% 38% }
-.aq-field-photos img:nth-child(2) { object-position:50% 16% }
-.aq-field-photos .aq-weighing,.aq-field-photos .aq-cage-detail { aspect-ratio:4/3; object-position:50% 52% }
 .aq-split ul { list-style:disc; padding-left:20px; margin-top:16px }
 .aq-pair { display:grid; grid-template-columns:1fr 1fr; gap:12px; align-items:center }
 .aq-split .aq-faq-heading { margin:28px 0 10px }
@@ -61,7 +55,6 @@
 @media(max-width:700px) {
  .aq-wrap { width:calc(100% - 40px) }
  .aq-hero,.aq-split { grid-template-columns:1fr; gap:26px }
- .aq-field-photos { grid-template-columns:1fr }
  .aq-actions { display:grid }
  .aq-hero { padding-block:32px }
  .aq-grid,.aq-grid.aq-industry { grid-template-columns:1fr; gap:16px }
@@ -95,8 +88,6 @@
 .aq-operator p { color:inherit }
 #about { grid-template-columns:repeat(2,minmax(0,1fr)) }
 #about img { aspect-ratio:16/9; object-fit:cover; object-position:center 23% }
-.aq-field-photos { grid-column:auto; display:block }
-.aq-feed-scroll { overflow-x:auto }
 @media(max-width:700px) {
  #about { grid-template-columns:1fr }
  #features .aq-grid { grid-template-columns:1fr; gap:0 }
@@ -104,9 +95,6 @@
  #features .aq-card svg { grid-row:span 2; margin:0 }
  #features .aq-card p { margin-top:4px }
  .aq-path img { display:none }
- .aq-feed-scroll img { min-width:620px }
- #feeding h2 { margin-bottom:12px }
- #feeding .aq-feed-scroll { grid-row:2 }
  #demo form { grid-row:1 }
 }
 .aqua-home a.aq-email { color:var(--primary); text-decoration:underline; text-underline-offset:3px }
