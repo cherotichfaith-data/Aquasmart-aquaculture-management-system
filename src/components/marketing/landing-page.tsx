@@ -85,8 +85,9 @@ export default function LandingPage() {
       </section>
       <section id="how" className="aq-tint">
         <div className="aq-wrap aq-section">
-          <h2>From the feeding round to the farm review</h2>
+          <h2>From stocking to harvest</h2>
           <ol className="aq-workflow">
+            <li><h3>At stocking</h3><p>Record how many fish you stock in each cage, pond or tank and which batch they belong to.</p></li>
             <li><h3>At feeding</h3><p>Record how much feed went into each cage, pond or tank.</p></li>
             <li className="aq-weighing"><div><h3>At weighing</h3><p>Record the sample count and total weight. Compare average fish weight with the previous sample.</p></div>
               <figure><Image src="/aquasmart-weighing.webp" width={1204} height={1600} sizes="(max-width:700px) 90vw, 36vw" alt="Farm team lifting a net of fish on a hanging scale"/>
@@ -94,6 +95,7 @@ export default function LandingPage() {
               </figure>
             </li>
             <li><h3>At review</h3><p>A manager checks the entries, reviews growth and feed use, and uses the latest records to plan ahead.</p></li>
+            <li><h3>At harvest</h3><p>Record how many fish you harvest from the batch and their total weight.</p></li>
           </ol>
         </div>
       </section>
