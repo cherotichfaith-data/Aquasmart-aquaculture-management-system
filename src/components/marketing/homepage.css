@@ -108,6 +108,8 @@
 .aq-hero { padding-block:clamp(48px,6.6vw,100px) }
 .aq-hero h1 { max-width:19ch }
 .aq-hero p { color:#304754; max-width:49ch }
+.aq-hero .aq-brand-link { color:var(--primary); font-weight:inherit }
+.aq-hero .aq-brand-link:hover { text-decoration:none }
 .aq-hero .aq-actions { margin-bottom:0 }
 .aq-hero a.secondary:hover { color:var(--primary); background:var(--accent) }
 .aq-device-scene { box-shadow:0 10px 32px #18364c17; border-radius:14px }
