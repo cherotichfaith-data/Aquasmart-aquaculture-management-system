@@ -213,10 +213,10 @@ export default function LoginForm() {
           <div className="flex items-center justify-between gap-4">
             <Link href="/" className="flex items-center" aria-label="SUSTAIN Aquasmart home">
               <Image
-                src="/sustain-aquasmart-wordmark.png"
+                src="/sustain-aquasmart-logo.png"
                 alt="SUSTAIN Aquasmart"
-                width={1200}
-                height={131}
+                width={1092}
+                height={144}
                 className="h-7 w-auto"
                 priority
               />

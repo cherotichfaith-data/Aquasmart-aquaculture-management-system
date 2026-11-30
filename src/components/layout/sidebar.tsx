@@ -167,10 +167,10 @@ function LogoBlock({
         >
           {!collapsed || mobile ? (
             <Image
-              src="/sustain-aquasmart-wordmark-white.png"
+              src="/sustain-aquasmart-logo-white.png"
               alt="SUSTAIN Aquasmart"
-              width={1200}
-              height={131}
+              width={1092}
+              height={144}
               className="h-auto w-auto max-h-6 max-w-[168px] object-contain object-left"
               priority
             />

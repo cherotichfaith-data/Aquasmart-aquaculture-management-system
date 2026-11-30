@@ -115,7 +115,7 @@ export default function WorkspaceSelector({initialOrganizations = [], initialDis
   }}>{organizations.map(o => <option key={o.id} value={o.id}>{o.name}</option>)}</select>
   const signOutAction = async () => { await signOut(); router.push("/auth") }
   return <div className="ws">
-    <header><div className="ws-bar"><a href="/" aria-label="Aquasmart home"><Image src="/sustain-aquasmart-wordmark.png" alt="SUSTAIN Aquasmart" width={204} height={30}/></a>
+    <header><div className="ws-bar"><a href="/" aria-label="Aquasmart home"><Image src="/sustain-aquasmart-logo.png" alt="SUSTAIN Aquasmart" width={204} height={27}/></a>
       {org && <label className="ws-desktop-picker">Workspace {picker}</label>}
       <details className="ws-account"><summary aria-label="Account menu"><b>{name.split(/\s+/).slice(0,2).map(w => w[0]).join("").toUpperCase() || "A"}</b><span>{name}</span></summary><button onClick={signOutAction}>Sign out</button></details>
     </div></header>
