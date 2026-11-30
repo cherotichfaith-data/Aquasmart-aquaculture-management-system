@@ -40,7 +40,7 @@ export default function LandingPage() {
         <div className="aq-actions"><a className="aq-button" href={demoEmail}>Request a demo</a><a className="aq-button secondary" href="#how">See how it works</a></div>
         </div>
         <div className="aq-device-scene">
-          <Image priority src="/aquasmart-dashboard-drone.webp" width={1909} height={824} sizes="(max-width:700px) 100vw, 55vw" alt="Aquasmart dashboard on a laptop beside the mobile view, overlooking lake cages" />
+          <Image priority src="/aquasmart-dashboard-drone.webp" width={1909} height={824} sizes="(max-width:700px) 100vw, 55vw" alt="Lakeview Demo Farm dashboard on a laptop beside the mobile view, overlooking lake cages" />
           <svg viewBox="0 0 1909 824" aria-hidden="true" focusable="false">
             <defs>
               <image id="aq-desktop-screen" href="/aquasmart-dashboard-screen.png" width="1" height="1" preserveAspectRatio="none" />
@@ -51,13 +51,13 @@ export default function LandingPage() {
             <g transform="matrix(874 1 66 500 333 99)" clipPath="url(#aq-screen-upper)"><use href="#aq-desktop-screen" /></g>
             <g transform="matrix(891 -22 49 523 333 99)" clipPath="url(#aq-screen-lower)"><use href="#aq-desktop-screen" /></g>
             {/* The phone follows the same snapshot as the laptop, in its stacked card layout. */}
-            <g transform="translate(93 309) matrix(1 -.025 .044 1 0 0)">
+            <g transform="translate(93 309) matrix(1 -.025 .044 1 0 0)"><rect x="-4" y="-46" width="217" height="46" fill="#e8eef5"/><text x="5" y="-18" fontSize="16" fontWeight="700" fontFamily="Arial, sans-serif" fill="#123957">Lakeview Demo Farm</text>
               <rect x="-4" width="217" height="319" fill="#e8eef5" />
               {[
-                ["# FISH", "524,975"],
-                ["BIOMASS", "29,933.6 kg"],
-                ["PRODUCTION EFCR", "1.57"],
-                ["FEED STOCK", "14,540 kg"],
+                ["# FISH", "264,743"],
+                ["BIOMASS", "29,834.5 kg"],
+                ["EFCR", "1.26"],
+                ["FEED STOCK", "11,012 kg"],
               ].map(([label, value], index) => (
                 <g key={label} transform={`translate(0 ${index * 80 + 4})`}>
                   <rect width="209" height="68" rx="7" fill="#f8fafc" stroke="#cbd5df" />
