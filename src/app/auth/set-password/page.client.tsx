@@ -137,10 +137,10 @@ export default function SetPasswordPageClient() {
       <section className="relative z-10 w-full max-w-md rounded-[24px] border border-[color:color-mix(in_srgb,var(--card)_70%,transparent)] bg-[linear-gradient(135deg,color-mix(in_srgb,var(--card)_82%,transparent),color-mix(in_srgb,var(--card)_68%,transparent))] p-6 shadow-[0_24px_70px_color-mix(in_srgb,var(--chart-5)_18%,transparent)] backdrop-blur-[18px]">
         <div className="flex flex-col gap-3">
           <Image
-            src="/sustain-aquasmart-wordmark.png"
+            src="/sustain-aquasmart-logo.png"
             alt="SUSTAIN Aquasmart"
-            width={1200}
-            height={131}
+            width={1092}
+            height={144}
             className="h-8 w-auto self-start"
             priority
           />

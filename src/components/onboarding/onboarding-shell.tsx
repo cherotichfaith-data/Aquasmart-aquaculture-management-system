@@ -17,10 +17,10 @@ export function OnboardingShell({
         <div className="flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <Image
-              src="/sustain-aquasmart-wordmark.png"
+              src="/sustain-aquasmart-logo.png"
               alt="SUSTAIN Aquasmart"
-              width={1200}
-              height={131}
+              width={1092}
+              height={144}
               className="h-8 w-auto"
               priority
             />

@@ -27,7 +27,7 @@ export default function LandingPage() {
 
   return <div className="aqua-home">
     <header className="aq-header"><div className="aq-wrap aq-bar">
-      <a href="#product" aria-label="SUSTAIN Aquasmart home"><Image src="/sustain-aquasmart-wordmark.png" width={206} height={30} alt="SUSTAIN Aquasmart" /></a>
+      <a href="#product" aria-label="SUSTAIN Aquasmart home"><Image src="/sustain-aquasmart-logo.png" width={206} height={27} alt="SUSTAIN Aquasmart" /></a>
       <button type="button" className="aq-menu" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="aq-nav" onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
       <nav id="aq-nav" className={open ? "is-open" : ""} aria-label="Main navigation">
         {nav.map(([label,id]) => <a key={id} href={"#"+id} onClick={() => setOpen(false)}>{label}</a>)}
