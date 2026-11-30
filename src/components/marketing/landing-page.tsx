@@ -68,12 +68,6 @@ export default function LandingPage() {
             </g>
           </svg>
         </div>
-        <svg className="aq-mobile-dashboard" viewBox="0 0 288 246" role="img" aria-label="Dashboard snapshot showing 524,975 fish and 29,933.6 kilograms of biomass">
-          <defs><image id="aq-dashboard-original" href="/aquasmart-dashboard-screen.png" width="1435" height="895" /></defs>
-          <svg width="288" height="43" viewBox="128 14 288 43"><use href="#aq-dashboard-original" /></svg>
-          <svg y="43" width="288" height="101" viewBox="127 221 288 101"><use href="#aq-dashboard-original" /></svg>
-          <svg y="144" width="288" height="101" viewBox="418 221 288 101"><use href="#aq-dashboard-original" /></svg>
-        </svg>
       </div></section>
       <section id="features" className="aq-wrap aq-section">
         <h2>What do you need to know this week?</h2>
