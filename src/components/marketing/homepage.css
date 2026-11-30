@@ -113,14 +113,9 @@
 .aq-hero .aq-actions { margin-bottom:0 }
 .aq-hero a.secondary:hover { color:var(--primary); background:var(--accent) }
 .aq-device-scene { box-shadow:0 10px 32px #18364c17; border-radius:14px }
-.aq-mobile-dashboard { display:none }
 @media(min-width:701px) {
  .aq-workflow { min-height:clamp(390px,38vw,530px); align-content:center }
  .aq-workflow img { object-position:center 54% }
-}
-@media(max-width:700px) {
- .aq-device-scene { display:none }
- .aq-mobile-dashboard { display:block; width:min(100%,360px); margin-inline:auto; background:#f2f5f8; padding:10px; border:1px solid var(--border); border-radius:14px }
 }
 #features .aq-card { background:transparent; border:0; border-top:2px solid #96bacb; border-radius:0; padding:20px 12px 0 0 }
 #how { background:linear-gradient(180deg,#edf5f8,#f6f9fa) }
