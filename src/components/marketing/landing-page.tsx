@@ -18,8 +18,9 @@ const faqs = [
   ["Can we manage more than one farm?", "Yes. Each farm has its own workspace and records. Team members can switch between farms they have access to."],
   ["Can we export our records?", "Yes. You can export production and feed reports."],
 ]
-const contact = "severin@sustain-aquaculture.com"
-const demoEmail = `mailto:${contact}?subject=${encodeURIComponent("Aquasmart demo request")}&body=${encodeURIComponent("Hello Severin, I’d like to arrange an Aquasmart demo for my farm.")}`
+const contacts = ["severin@sustain-aquaculture.com", "cherotich@samaki.fish"]
+const teamEmail = "mailto:" + contacts.join(",")
+const demoEmail = `${teamEmail}?subject=${encodeURIComponent("Aquasmart demo request")}&body=${encodeURIComponent("Hello Aquasmart team, I’d like to arrange an Aquasmart demo for my farm.")}`
 
 export default function LandingPage() {
   const [open, setOpen] = useState(false)
@@ -100,9 +101,9 @@ export default function LandingPage() {
       <section id="contact" className="aq-tint"><div className="aq-wrap aq-section aq-demo">
         <div><h2>Take a closer look at Aquasmart</h2>
           <p>Walk through a batch from stocking to harvest. See how your team would record feeding, review growth and plan the next feed order.</p></div>
-        <div><a className="aq-button" href={demoEmail}>Request a demo</a><p><a href={"mailto:"+contact}>{contact}</a></p></div>
+        <div><a className="aq-button" href={demoEmail}>Request a demo</a>{contacts.map(email => <p key={email}><a href={"mailto:" + email}>{email}</a></p>)}</div>
       </div></section>
     </main>
-    <footer><div className="aq-wrap aq-section aq-foot"><div><strong>SUSTAIN Aquasmart</strong><p>Record-based management for farms with cages, ponds and tanks.<br/>Part of the SUSTAIN Platform.</p></div><div><a href="#how">How it works</a><a href="#features">Farm decisions</a><a href={demoEmail}>Request a demo</a></div><div><a href="/aquasmart-daily-records.pdf" download>Daily records checklist (PDF)</a><a href={"mailto:"+contact}>Contact the team</a><small>© 2026 SUSTAIN Switzerland GmbH</small></div></div></footer>
+    <footer><div className="aq-wrap aq-section aq-foot"><div><strong>SUSTAIN Aquasmart</strong><p>Record-based management for farms with cages, ponds and tanks.<br/>Part of the SUSTAIN Platform.</p></div><div><a href="#how">How it works</a><a href="#features">Farm decisions</a><a href={demoEmail}>Request a demo</a></div><div><a href="/aquasmart-daily-records.pdf" download>Daily records checklist (PDF)</a><a href={teamEmail}>Contact the team</a><small>© 2026 SUSTAIN Switzerland GmbH</small></div></div></footer>
   </div>
 }
